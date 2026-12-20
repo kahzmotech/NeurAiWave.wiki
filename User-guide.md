@@ -84,6 +84,13 @@ restore a backup, and delete everything.
 ### Settings
 Emergency number, a person to call, popups, the desktop pet, the AI, and how long data is kept (60 days to 10 years).
 
+## Show it to your doctor
+
+1. Open **Health** and save the report.
+2. Open the file, read it, and print it or take it with you. It is not encrypted, so look after it.
+3. Say when you noticed something yourself, and mention new medicines, injuries, sleep and a new keyboard.
+4. Tell them that this is an unvalidated app. It can start a conversation, not answer it.
+
 ## Keyboard and commands
 
 | Keys or command | Does |

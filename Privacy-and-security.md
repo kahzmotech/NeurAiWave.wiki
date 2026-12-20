@@ -1,3 +1,5 @@
+The technical version. For a short one in plain words, see [your privacy](https://github.com/kahzmotech/NeurAiWave/wiki/Your-privacy).
+
 ## Protected
 
 | Threat | Protection |

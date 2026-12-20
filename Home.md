@@ -29,7 +29,9 @@ Not sure whether your Linux is supported? See [the list](https://github.com/kahz
 | Know what the little pet is doing | [Nawi](https://github.com/kahzmotech/NeurAiWave/wiki/Nawi-the-pet) |
 | Get a quick answer | [Questions](https://github.com/kahzmotech/NeurAiWave/wiki/Questions) |
 | Fix a problem | [Troubleshooting](https://github.com/kahzmotech/NeurAiWave/wiki/Troubleshooting) |
-| Know what it can and cannot protect | [Privacy and security](https://github.com/kahzmotech/NeurAiWave/wiki/Privacy-and-security) |
+| Know what happens to my data | [Your privacy](https://github.com/kahzmotech/NeurAiWave/wiki/Your-privacy) |
+| Know what it can and cannot protect, in detail | [Privacy and security](https://github.com/kahzmotech/NeurAiWave/wiki/Privacy-and-security) |
+| Know whether I may use it at work, or change it | [Licence questions](https://github.com/kahzmotech/NeurAiWave/wiki/Licence-questions) |
 | See the science behind it | [Evidence](https://github.com/kahzmotech/NeurAiWave/wiki/Evidence) |
 | Use it in a study | [Research](https://github.com/kahzmotech/NeurAiWave/wiki/Research) |
 | Understand or change the code | [Architecture](https://github.com/kahzmotech/NeurAiWave/wiki/Architecture) and [Contributing](https://github.com/kahzmotech/NeurAiWave/wiki/Contributing) |
@@ -44,5 +46,5 @@ Not sure whether your Linux is supported? See [the list](https://github.com/kahz
 ## Licence
 
 NeurAiWave is made by Minhajul Hossain. It is free for noncommercial use under the
-[PolyForm Noncommercial License 1.0.0](https://github.com/kahzmotech/NeurAiWave/blob/main/LICENSE). Changed versions need their own name and logo, and must keep the credit.
-See [name, logo and credit](https://github.com/kahzmotech/NeurAiWave/wiki/Name-logo-and-credit).
+[PolyForm Noncommercial License 1.0.0](https://github.com/kahzmotech/NeurAiWave/blob/main/LICENSE). Changed versions need their own name, logo and pet, and must keep the credit.
+See [licence questions](https://github.com/kahzmotech/NeurAiWave/wiki/Licence-questions).

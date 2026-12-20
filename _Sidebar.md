@@ -6,7 +6,8 @@
 - [Nawi the pet](https://github.com/kahzmotech/NeurAiWave/wiki/Nawi-the-pet)
 - [Questions](https://github.com/kahzmotech/NeurAiWave/wiki/Questions)
 - [Troubleshooting](https://github.com/kahzmotech/NeurAiWave/wiki/Troubleshooting)
-- [Privacy and security](https://github.com/kahzmotech/NeurAiWave/wiki/Privacy-and-security)
+- [Your privacy](https://github.com/kahzmotech/NeurAiWave/wiki/Your-privacy)
+- [Licence questions](https://github.com/kahzmotech/NeurAiWave/wiki/Licence-questions)
 - [Changelog](https://github.com/kahzmotech/NeurAiWave/wiki/Changelog)
 
 **Science**
@@ -17,6 +18,7 @@
 **Developers**
 
 - [Architecture](https://github.com/kahzmotech/NeurAiWave/wiki/Architecture)
+- [Privacy and security](https://github.com/kahzmotech/NeurAiWave/wiki/Privacy-and-security)
 - [Design decisions](https://github.com/kahzmotech/NeurAiWave/wiki/Design-decisions)
 - [Contributing](https://github.com/kahzmotech/NeurAiWave/wiki/Contributing)
 - [Report a security problem](https://github.com/kahzmotech/NeurAiWave/wiki/Report-a-security-problem)

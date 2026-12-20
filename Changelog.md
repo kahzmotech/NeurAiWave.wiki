@@ -1,3 +1,10 @@
+## Since 1.0.1
+
+Documents only, the app is unchanged:
+- New pages: [your privacy](https://github.com/kahzmotech/NeurAiWave/wiki/Your-privacy) in plain words, and [licence questions](https://github.com/kahzmotech/NeurAiWave/wiki/Licence-questions)
+- New guides: checking a download, hearing about new versions, and showing a report to your doctor
+- The licence notice now also names the pet Nawi
+
 ## 1.0.1 (20 December 2026)
 
 **New: Nawi, a small pixel pet on your desktop**
