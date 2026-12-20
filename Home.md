@@ -1,4 +1,4 @@
-![NeurAiWave logo](https://raw.githubusercontent.com/kahzmotech/NeurAiWave/main/branding/neuraiwave-logo.svg)
+<img src="https://raw.githubusercontent.com/kahzmotech/NeurAiWave/main/branding/neuraiwave-logo.svg" width="110" alt="NeurAiWave logo">
 
 **NeurAiWave is a private, offline Linux app that learns how you type and tells you when that changes.**
 Some neurological conditions change typing early. The app looks for such changes, explains them in plain words,
