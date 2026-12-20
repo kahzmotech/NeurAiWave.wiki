@@ -1,0 +1,1 @@
+NeurAiWave does not diagnose. If you feel unwell, get medical help. · [Download](https://github.com/kahzmotech/NeurAiWave/releases/latest) · [Report a problem](https://github.com/kahzmotech/NeurAiWave/issues) · © 2026 Minhajul Hossain, [noncommercial licence](https://github.com/kahzmotech/NeurAiWave/blob/main/LICENSE)

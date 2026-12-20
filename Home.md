@@ -1,0 +1,48 @@
+![NeurAiWave logo](https://raw.githubusercontent.com/kahzmotech/NeurAiWave/main/branding/neuraiwave-logo.svg)
+
+**NeurAiWave is a private, offline Linux app that learns how you type and tells you when that changes.**
+Some neurological conditions change typing early. The app looks for such changes, explains them in plain words,
+and suggests when to see a doctor.
+
+> [!IMPORTANT]
+> **It is not a medical device and does not diagnose.** It can miss real problems and flag harmless changes.
+> It has been tested on simulated typing only, not on patients. If you feel unwell, get medical help,
+> whatever the app shows.
+
+![The overview page, with an invented person](https://raw.githubusercontent.com/kahzmotech/NeurAiWave/main/docs/images/overview.png)
+
+## Start here
+
+1. Download the [latest version](https://github.com/kahzmotech/NeurAiWave/releases/latest) and unpack it
+2. Open a terminal in its folder. To look around first, run `./run.py demo`. It installs nothing
+3. Run `./install.sh`, then open NeurAiWave from your apps
+4. Type as usual. It needs about two weeks to learn what is normal for you
+
+Not sure whether your Linux is supported? See [the list](https://github.com/kahzmotech/NeurAiWave/wiki/Install#does-it-work-on-my-linux).
+
+## I want to...
+
+| | |
+|---|---|
+| Install, update or remove it | [Install](https://github.com/kahzmotech/NeurAiWave/wiki/Install) |
+| Understand the pages and results | [User guide](https://github.com/kahzmotech/NeurAiWave/wiki/User-guide) |
+| Know what the little pet is doing | [Nawi](https://github.com/kahzmotech/NeurAiWave/wiki/Nawi-the-pet) |
+| Get a quick answer | [Questions](https://github.com/kahzmotech/NeurAiWave/wiki/Questions) |
+| Fix a problem | [Troubleshooting](https://github.com/kahzmotech/NeurAiWave/wiki/Troubleshooting) |
+| Know what it can and cannot protect | [Privacy and security](https://github.com/kahzmotech/NeurAiWave/wiki/Privacy-and-security) |
+| See the science behind it | [Evidence](https://github.com/kahzmotech/NeurAiWave/wiki/Evidence) |
+| Use it in a study | [Research](https://github.com/kahzmotech/NeurAiWave/wiki/Research) |
+| Understand or change the code | [Architecture](https://github.com/kahzmotech/NeurAiWave/wiki/Architecture) and [Contributing](https://github.com/kahzmotech/NeurAiWave/wiki/Contributing) |
+
+## Four promises
+
+- **No internet.** The Linux kernel refuses the app any network connection
+- **No words.** It measures timing, and never stores or passes on which letters you typed
+- **Encrypted.** Your records are tied to your computer, or protected by your passphrase
+- **Your choice.** No keyboard is opened before you agree, or while you pause it
+
+## Licence
+
+NeurAiWave is made by Minhajul Hossain. It is free for noncommercial use under the
+[PolyForm Noncommercial License 1.0.0](https://github.com/kahzmotech/NeurAiWave/blob/main/LICENSE). Changed versions need their own name and logo, and must keep the credit.
+See [name, logo and credit](https://github.com/kahzmotech/NeurAiWave/wiki/Name-logo-and-credit).
