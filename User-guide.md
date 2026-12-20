@@ -83,6 +83,7 @@ restore a backup, and delete everything.
 
 ### Settings
 Emergency number, a person to call, popups, the desktop pet, the AI, and how long data is kept (60 days to 10 years).
+Older records are deleted by themselves, except the days that taught it your usual.
 
 ## Show it to your doctor
 
